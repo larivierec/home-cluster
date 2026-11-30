@@ -36,7 +36,7 @@ spec:
           app:
             image:
               repository: codeberg.org/k8s-gateway/k8s_gateway
-              tag: 1.11.0@sha256:26fb4903358a346ab8478436b51f55002e25bc77cb2e9384195b74dfbbfa978e
+              tag: 1.12.0@sha256:0395dd2920fcc69f099f0a7cf30e4fa961ced7a405952c6f55fee2a364247112
             args: ["-conf", "/etc/coredns/Corefile"]
             probes:
               readiness:
