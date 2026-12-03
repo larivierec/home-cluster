@@ -82,7 +82,7 @@ jobs:
           ref: "${{ matrix.branches == 'default' && github.event.repository.default_branch || '' }}"
 
       - name: Gather Images
-        uses: home-operations/flate/action@4e07f351352d235a335e5a1f0a088eab7ec40997 # v0.8.0
+        uses: home-operations/flate/action@da0b09e42e36df3e4b1f5ac5c611df444a7690b4 # v0.8.1
         with:
           base: ""
       - name: Write offline image inputs
