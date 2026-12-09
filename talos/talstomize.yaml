@@ -13,7 +13,7 @@ additionalSubjectAltNames:
 
 installer:
   # renovate: datasource=custom.talos-factory depName=siderolabs/talos
-  talosVersion: v1.14.7
+  talosVersion: v1.14.8
   schematic:
     customization:
       extraKernelArgs:
