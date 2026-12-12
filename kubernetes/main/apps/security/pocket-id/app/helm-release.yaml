@@ -112,6 +112,10 @@ spec:
       var:
         type: emptyDir
         sizeLimit: 1Gi
+      cache:
+        type: emptyDir
+        globalMounts:
+          - path: /app/cache
       encryption:
         enabled: true
         type: secret
