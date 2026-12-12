@@ -34,6 +34,10 @@ installer:
 
 patches:
   - apiVersion: v1alpha1
+    kind: DiscoveryServiceConfig
+    name: primary
+    endpoint: https://discovery.talos.dev/
+  - apiVersion: v1alpha1
     kind: KubeNodeConfig
     nodeIP:
       validSubnets:
@@ -139,19 +143,23 @@ controlplanePatches:
   - apiVersion: v1alpha1
     kind: KubeExternalManifestConfig
     name: prometheus-operator-crds
-    url: https://github.com/prometheus-operator/prometheus-operator/releases/download/v0.94.1/stripped-down-crds.yaml
+    # renovate: datasource=docker depName=ghcr.io/prometheus-operator/prometheus-operator
+    url: https://github.com/prometheus-operator/prometheus-operator/releases/download/v0.95.2/stripped-down-crds.yaml
   - apiVersion: v1alpha1
     kind: KubeExternalManifestConfig
     name: gateway-api-standard
-    url: https://github.com/kubernetes-sigs/gateway-api/releases/download/v1.6.3/standard-install.yaml
+    # renovate: datasource=github-releases depName=kubernetes-sigs/gateway-api
+    url: https://github.com/kubernetes-sigs/gateway-api/releases/download/v1.7.0/standard-install.yaml
   - apiVersion: v1alpha1
     kind: KubeExternalManifestConfig
     name: external-dns-dnsendpoints-crd
-    url: https://raw.githubusercontent.com/kubernetes-sigs/external-dns/refs/tags/v0.23.0/config/crd/standard/dnsendpoints.externaldns.k8s.io.yaml
+    # renovate: datasource=github-releases depName=kubernetes-sigs/external-dns
+    url: https://raw.githubusercontent.com/kubernetes-sigs/external-dns/refs/tags/v0.24.0/config/crd/standard/dnsendpoints.externaldns.k8s.io.yaml
   - apiVersion: v1alpha1
     kind: KubeExternalManifestConfig
     name: dragonfly-operator-crd
-    url: https://raw.githubusercontent.com/dragonflydb/dragonfly-operator/refs/tags/v1.7.1/manifests/crd.yaml
+    # renovate: datasource=github-releases depName=dragonflydb/dragonfly-operator
+    url: https://raw.githubusercontent.com/dragonflydb/dragonfly-operator/refs/tags/v1.9.0/manifests/crd.yaml
   - cluster:
       etcd:
         extraArgs:
