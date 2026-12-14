@@ -144,7 +144,7 @@ controlplanePatches:
     kind: KubeExternalManifestConfig
     name: prometheus-operator-crds
     # renovate: datasource=docker depName=ghcr.io/prometheus-operator/prometheus-operator
-    url: https://github.com/prometheus-operator/prometheus-operator/releases/download/v0.95.2/stripped-down-crds.yaml
+    url: https://github.com/prometheus-operator/prometheus-operator/releases/download/v0.96.0/stripped-down-crds.yaml
   - apiVersion: v1alpha1
     kind: KubeExternalManifestConfig
     name: gateway-api-standard
