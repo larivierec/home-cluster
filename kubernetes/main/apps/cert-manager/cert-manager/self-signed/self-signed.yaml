@@ -20,7 +20,8 @@ spec:
   secretName: eso-ca-secret
   privateKey:
     algorithm: ECDSA
-    size: 256
+    size: 384
+    rotationPolicy: Always
   issuerRef:
     name: selfsigned
     kind: ClusterIssuer
