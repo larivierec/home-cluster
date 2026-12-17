@@ -6,7 +6,7 @@ controlPlaneEndpoint: https://192.168.60.250:6443
 # renovate: datasource=custom.talos-factory depName=siderolabs/talos
 talosVersion: v1.14.8
 # renovate: datasource=docker depName=ghcr.io/siderolabs/kubelet
-kubernetesVersion: v1.38.0
+kubernetesVersion: v1.37.4
 secrets: ./talsecret.sops.yaml
 dnsDomain: cluster.local
 additionalSubjectAltNames:
