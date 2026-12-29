@@ -9,7 +9,7 @@ spec:
   chart:
     spec:
       chart: kube-prometheus-stack
-      version: 96.11.2
+      version: 96.13.0
       sourceRef:
         kind: HelmRepository
         name: prometheus-community
