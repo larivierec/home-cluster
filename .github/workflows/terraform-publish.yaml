@@ -21,7 +21,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Set up Homebrew
-        uses: Homebrew/actions/setup-homebrew@ef0ccf4226288a267744fd91840750a0242756ea # main
+        uses: Homebrew/actions/setup-homebrew@9f1ac993836e1b79f3870fb1073857d669a65d74 # main
 
       - name: Setup Tools
         run: |
@@ -64,7 +64,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Set up Homebrew
-        uses: Homebrew/actions/setup-homebrew@ef0ccf4226288a267744fd91840750a0242756ea # main
+        uses: Homebrew/actions/setup-homebrew@9f1ac993836e1b79f3870fb1073857d669a65d74 # main
 
       - name: Setup Tools
         run: |
