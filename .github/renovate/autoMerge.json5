@@ -16,7 +16,7 @@
       ],
       matchPackageNames: [
         "ghcr.io/larivierec/cloudflare-ddns",
-        "codeberg.org/k8s-gateway/k8s_gateway"
+        "codefloe.com/k8s-gateway/k8s_gateway"
       ]
     },
   ]

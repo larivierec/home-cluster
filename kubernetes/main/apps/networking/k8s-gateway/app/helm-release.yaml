@@ -35,7 +35,7 @@ spec:
         containers:
           app:
             image:
-              repository: codeberg.org/k8s-gateway/k8s_gateway
+              repository: codefloe.com/k8s-gateway/k8s_gateway
               tag: 1.12.1@sha256:20685b71a0048069f32575aae56058fc8405d817e0a72f2e23324477488c158c
             args: ["-conf", "/etc/coredns/Corefile"]
             probes:
